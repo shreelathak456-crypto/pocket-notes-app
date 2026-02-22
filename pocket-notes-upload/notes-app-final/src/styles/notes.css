@@ -1,0 +1,106 @@
+.notes-area.empty {
+  width: 75%;
+  background: #dae5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.notes-content h1 {
+  font-size: 26px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.notes-content p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+.notes-image {
+  max-width: 200px;
+}
+
+.encryption {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8.5px;
+  color: #555;
+}
+
+.notes-area.group {
+  width: 75%;
+  background: #dae5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 20px;
+  font-size: 12px;
+}
+
+.notes-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 15px;
+  padding-right: 10px;
+}
+
+.note-bubble {
+  background: #fff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.note-bubble p {
+  margin: 0;
+}
+
+.note-date {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 5px;
+  font-size: 8px;
+}
+
+.note-input {
+  display: flex;
+  gap: 10px;
+  font-size: 10px;
+}
+
+.note-input textarea {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  height: 50px;
+  font-size: 12px;
+}
+
+.note-input button {
+  width: 50px;
+  border: none;
+  border-radius: 8px;
+  background: #16008b;
+  color: white;
+  cursor: pointer;
+}
+
+.note-input button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
